@@ -23,7 +23,8 @@ In version 6+, look for the option _Cite SasView_. In version 5 or earlier, look
 
 | SasView 6 | Citation                                                                |
 |-----------|-------------------------------------------------------------------------|
-| 6.2.0     | S. Shrestha et al. SasView Version 6.2.0, 10.5281/zenodo.20270235        |
+| 6.2.1     | P. Sharp et al. SasView Version 6.2.1, 10.5281/zenodo.23341941          |
+| 6.2.0     | S. Shrestha et al. SasView Version 6.2.0, 10.5281/zenodo.20270235       |
 | 6.1.3     | J. Krzywon et al. SasView Version 6.1.3, 10.5281/zenodo.18352296        |
 | 6.1.2     | J. Krzywon et al. SasView Version 6.1.2, 10.5281/zenodo.17795298        |
 | 6.1.1     | J.A. Crake-Merani et al. SasView Version 6.1.1, 10.5281/zenodo.17237394 |
